@@ -1164,6 +1164,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
   },
+  "elon-musk-of-tweets-november-26-november-28-2026-0-39": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
   "elon-musk-of-tweets-november-3-november-10-2026-240-259": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1913,6 +1918,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-19T13:23:13Z"
+  },
+  "epl-not-che-2026-11-27-che": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
+  "epl-not-che-2026-11-27-not": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
   },
   "epl-not-mac-2026-11-07-mac": {
     "outcome": 0,
@@ -2754,6 +2769,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T22:30:48Z"
   },
+  "lal-lev-rrc-2026-11-27-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
   "lal-mad-bar-2026-11-08-bar": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -3378,6 +3398,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "sea-ven-bol-2026-11-27-bol": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
   },
   "sea-ven-int-2026-10-28-int": {
     "outcome": 1,
@@ -5034,6 +5059,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-04T14:37:45Z"
   },
+  "will-ann-kao-win-the-next-hsinchu-city-mayor-election-20260813135716401": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
   "will-annual-inflation-be-3pt5-in-september-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5138,6 +5168,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-24T17:50:38Z"
+  },
+  "will-bitcoin-dip-to-58k-on-november-27-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
   },
   "will-bitcoin-dip-to-59k-on-november-19-2026": {
     "outcome": 0,
@@ -5949,6 +5984,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T20:16:52Z"
   },
+  "will-hsieh-lung-chieh-win-the-next-tainan-mayor-election-20260813125857501": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
+  "will-huang-shih-chieh-win-the-next-taoyuan-mayor-election-20260813125857302": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
   "will-iliana-iotova-win-the-2026-bulgarian-presidential-first-round-by-10-20": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6044,6 +6089,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
   },
+  "will-ko-chih-en-win-the-next-kaohsiung-mayor-election-20260813125857601": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
+  },
   "will-kylian-mbapp-win-the-2026-ballon-dor": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6053,6 +6103,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
+  },
+  "will-lai-jui-lung-win-the-next-kaohsiung-mayor-election-20260813125857602": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-28T15:35:49Z"
   },
   "will-lamine-yamal-win-the-2026-ballon-dor": {
     "outcome": 0,
