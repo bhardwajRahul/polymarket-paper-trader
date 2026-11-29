@@ -164,6 +164,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T20:16:52Z"
   },
+  "bitcoin-above-60k-on-november-29-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T19:02:28Z"
+  },
   "bitcoin-above-62k-on-november-17-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -1633,6 +1638,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-10T16:26:00Z"
+  },
+  "epl-ars-mac-2026-11-29-ars": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T19:02:28Z"
+  },
+  "epl-ars-mac-2026-11-29-mac": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T19:02:28Z"
   },
   "epl-ast-bre-2026-10-10-bre": {
     "outcome": 0,
