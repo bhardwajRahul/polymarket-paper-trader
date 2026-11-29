@@ -2729,6 +2729,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-09T16:27:26Z"
   },
+  "lal-elc-mad-2026-11-28-mad": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
+  },
   "lal-esp-dep-2026-11-07-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2813,6 +2818,21 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T18:13:15Z"
+  },
+  "lal-rea-ala-2026-11-28-ala": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
+  },
+  "lal-rea-ala-2026-11-28-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
+  },
+  "lal-rea-ala-2026-11-28-rea": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
   },
   "lal-rea-cel-2026-11-21-draw": {
     "outcome": 0,
@@ -5034,6 +5054,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-03T14:21:15Z"
   },
+  "will-a-turkey-audibly-gobble-during-the-thanksgiving-turkey-pardon-on-november-24": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
+  },
   "will-acm-neto-win-the-2026-bahia-gubernatorial-election": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5153,6 +5178,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-26T16:57:52Z"
+  },
+  "will-bitcoin-dip-to-57k-on-november-28-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-29T15:37:21Z"
   },
   "will-bitcoin-dip-to-58k-november-16-22-2026": {
     "outcome": 1,
