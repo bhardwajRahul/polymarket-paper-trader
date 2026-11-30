@@ -2654,6 +2654,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
   },
+  "itsb-cat-ave-2026-11-30-ave": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
+  },
   "itsb-sam-cre-2026-11-29-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2778,6 +2783,21 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
+  },
+  "lal-esp-get-2026-11-30-esp": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
+  },
+  "lal-esp-get-2026-11-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
+  },
+  "lal-esp-get-2026-11-30-get": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
   },
   "lal-esp-mad-2026-10-17-mad": {
     "outcome": 1,
@@ -3279,6 +3299,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-12T15:32:19Z"
   },
+  "sea-cag-mil-2026-11-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
+  },
+  "sea-cag-mil-2026-11-30-mil": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
+  },
   "sea-com-cag-2026-11-21-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3343,6 +3373,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T18:13:15Z"
+  },
+  "sea-lec-ata-2026-11-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-11-30T23:41:19Z"
   },
   "sea-mil-ata-2026-10-18-mil": {
     "outcome": 1,
