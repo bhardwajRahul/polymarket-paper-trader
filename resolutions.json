@@ -114,6 +114,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-02T02:42:09Z"
   },
+  "bitcoin-above-58k-on-december-2-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "bitcoin-above-58k-on-november-20-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -183,6 +188,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-29T19:02:28Z"
+  },
+  "bitcoin-above-62k-on-december-2-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "bitcoin-above-62k-on-november-17-2026": {
     "outcome": 1,
@@ -1249,6 +1259,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-11T14:28:08Z"
   },
+  "elon-musk-of-tweets-november-30-december-2-2026-40-64": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "elon-musk-of-tweets-november-30-december-2-2026-65-89": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "elon-musk-of-tweets-november-30-december-2-2026-90-114": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "elon-musk-of-tweets-november-5-november-7-2026-115-139": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1709,6 +1734,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T13:07:22Z"
   },
+  "epl-ast-eve-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "epl-ast-ful-2026-10-31-ast": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1723,6 +1753,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T18:13:15Z"
+  },
+  "epl-bou-bri-2026-12-02-bou": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "epl-bou-bri-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "epl-bou-not-2026-11-21-bou": {
     "outcome": 1,
@@ -1778,6 +1818,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T13:07:22Z"
+  },
+  "epl-che-cry-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "epl-che-lee-2026-11-21-che": {
     "outcome": 0,
@@ -1864,6 +1909,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T16:59:39Z"
   },
+  "epl-hul-not-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "epl-hul-not-2026-12-02-not": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "epl-ips-bou-2026-11-08-bou": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -1924,6 +1979,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
   },
+  "epl-liv-sun-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "epl-mac-bri-2026-10-31-mac": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1943,6 +2003,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
+  },
+  "epl-mac-lee-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "epl-mun-ast-2026-11-08-ast": {
     "outcome": 0,
@@ -1988,6 +2053,21 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-03T14:21:15Z"
+  },
+  "epl-new-mun-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "epl-new-mun-2026-12-02-mun": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "epl-new-mun-2026-12-02-new": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "epl-not-ars-2026-10-18-ars": {
     "outcome": 1,
@@ -2169,10 +2249,20 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-15T13:58:49Z"
   },
+  "ethereum-above-1600-on-december-2-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "ethereum-above-1600-on-november-19-2026": {
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-19T19:35:49Z"
+  },
+  "ethereum-above-1700-on-december-2-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "ethereum-above-1700-on-november-17-2026": {
     "outcome": 1,
@@ -2764,6 +2854,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T13:07:22Z"
   },
+  "lal-bar-mad-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "lal-bar-mad-2026-12-02-mad": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
   "lal-bar-rea-2026-10-25-bar": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2998,6 +3098,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-22T18:18:02Z"
+  },
+  "lal-rso-rea-2026-12-02-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
+  },
+  "lal-rso-rea-2026-12-02-rea": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "lal-rso-sev-2026-11-29-exact-score-any-other": {
     "outcome": 0,
@@ -6973,6 +7083,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
+  },
+  "will-the-price-of-bitcoin-be-between-56000-58000-on-december-2-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-03T07:30:33Z"
   },
   "will-the-price-of-bitcoin-be-between-60000-62000-on-november-27-2026": {
     "outcome": 0,
