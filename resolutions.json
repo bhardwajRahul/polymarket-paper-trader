@@ -859,6 +859,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T14:42:58Z"
   },
+  "bun-bay-scp-2026-12-04-bay": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "bun-bay-scp-2026-12-04-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "bun-bay-scp-2026-12-04-scp": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
   "bun-dor-b04-2026-11-29-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1118,6 +1133,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
+  },
+  "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
   },
   "elon-musk-of-tweets-november-10-november-17-2026-200-219": {
     "outcome": 0,
@@ -2734,6 +2754,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
   },
+  "fl1-tou-psg-2026-12-04-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "fl1-tou-psg-2026-12-04-psg": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
   "fourth-jensen-huang-affair-reported-by-november-13": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2923,6 +2953,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "lal-ala-esp-2026-12-04-ala": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
   },
   "lal-ala-mad-2026-10-10-mad": {
     "outcome": 1,
@@ -3558,6 +3593,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
+  },
+  "sea-bol-rom-2026-12-04-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "sea-bol-rom-2026-12-04-rom": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
   },
   "sea-bol-udi-2026-11-22-exact-score-any-other": {
     "outcome": 0,
@@ -5559,6 +5604,31 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-06T13:22:08Z"
   },
+  "will-bitcoin-dip-to-45k-on-december-4-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-46k-november-30-december-6-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-46k-on-december-4-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-47k-on-december-4-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-48k-november-30-december-6-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
+  },
   "will-bitcoin-dip-to-50k-november-30-december-6-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -6243,6 +6313,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-02T02:42:09Z"
+  },
+  "will-ethereum-dip-to-1400-november-30-december-6-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T15:41:28Z"
   },
   "will-ethereum-dip-to-1500-in-november-2026": {
     "outcome": 0,
