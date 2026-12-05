@@ -94,10 +94,20 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
   },
+  "bitcoin-above-50k-on-december-5-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T18:57:29Z"
+  },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
+  },
+  "bitcoin-above-52k-on-december-5-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T18:57:29Z"
   },
   "bitcoin-above-54k-on-december-3-2026": {
     "outcome": 1,
@@ -108,6 +118,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
+  },
+  "bitcoin-above-54k-on-december-5-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T18:57:29Z"
   },
   "bitcoin-above-54k-on-november-24-2026": {
     "outcome": 1,
@@ -128,6 +143,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
+  },
+  "bitcoin-above-56k-on-december-5-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T18:57:29Z"
   },
   "bitcoin-above-56k-on-november-22-2026": {
     "outcome": 1,
@@ -2348,6 +2368,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-15T13:58:49Z"
+  },
+  "ethereum-above-1400-on-december-5-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-05T18:57:29Z"
   },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
