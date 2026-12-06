@@ -99,6 +99,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T18:57:29Z"
   },
+  "bitcoin-above-50k-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
+  },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -123,6 +128,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T18:57:29Z"
+  },
+  "bitcoin-above-54k-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
   },
   "bitcoin-above-54k-on-november-24-2026": {
     "outcome": 1,
@@ -2254,6 +2264,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-26T13:09:04Z"
   },
+  "epl-tot-ars-2026-12-06-ars": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
+  },
+  "epl-tot-ars-2026-12-06-tot": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
+  },
   "epl-tot-cov-2026-10-19-cov": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2399,6 +2419,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T18:57:29Z"
   },
+  "ethereum-above-1400-on-december-6-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
+  },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2408,6 +2433,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
+  },
+  "ethereum-above-1500-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-06T18:52:23Z"
   },
   "ethereum-above-1600-on-december-2-2026": {
     "outcome": 1,
