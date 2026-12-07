@@ -84,6 +84,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-10T14:56:43Z"
   },
+  "bitcoin-above-48k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "bitcoin-above-50k-on-december-3-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -104,6 +109,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-06T18:52:23Z"
   },
+  "bitcoin-above-50k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -113,6 +123,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T18:57:29Z"
+  },
+  "bitcoin-above-52k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "bitcoin-above-54k-on-december-3-2026": {
     "outcome": 1,
@@ -133,6 +148,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-06T18:52:23Z"
+  },
+  "bitcoin-above-54k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "bitcoin-above-54k-on-november-24-2026": {
     "outcome": 1,
@@ -1173,6 +1193,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
+  },
+  "elon-musk-of-tweets-december-1-december-8-2026-260-279": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "elon-musk-of-tweets-december-1-december-8-2026-280-299": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
@@ -2414,6 +2444,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-15T13:58:49Z"
   },
+  "ethereum-above-1300-on-december-7-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "ethereum-above-1400-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2423,6 +2458,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-06T18:52:23Z"
+  },
+  "ethereum-above-1400-on-december-7-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
@@ -3259,6 +3299,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-09T16:27:26Z"
   },
+  "lal-mad-bet-2026-12-06-mad": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "lal-osa-bil-2026-11-07-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3848,6 +3893,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "sea-mil-par-2026-12-06-mil": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "sea-mil-par-2026-12-06-par": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "sea-mon-cag-2026-10-19-cag": {
     "outcome": 0,
@@ -5534,6 +5589,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-18T15:43:56Z"
   },
+  "us-x-iran-effective-ceasefire-by-november-22-20261108": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "us-x-iran-effective-ceasefire-by-november-8-20261108": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5623,6 +5683,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-06T13:22:08Z"
+  },
+  "will-adama-barrow-win-the-2026-gambian-presidential-election": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "will-aleksandar-repic-win-the-2026-ljubljana-mayoral-election": {
     "outcome": 0,
@@ -5729,10 +5794,30 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-06T15:43:12Z"
   },
+  "will-bitcoin-dip-to-40k-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "will-bitcoin-dip-to-40k-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-06T15:43:12Z"
+  },
+  "will-bitcoin-dip-to-40k-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-dip-to-42k-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-dip-to-43k-on-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "will-bitcoin-dip-to-45k-on-december-4-2026": {
     "outcome": 1,
@@ -6189,6 +6274,26 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-07T13:29:25Z"
   },
+  "will-bitcoin-reach-48k-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-reach-50k-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-reach-52k-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-reach-54k-november-30-december-6-2026-from-december-4": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "will-bitcoin-reach-59k-on-december-3-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -6439,6 +6544,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-06T13:22:08Z"
   },
+  "will-ethereum-dip-to-1000-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-ethereum-dip-to-1100-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-ethereum-dip-to-1200-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
+  },
   "will-ethereum-dip-to-1400-in-november-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6593,6 +6713,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
+  },
+  "will-ethereum-reach-1800-november-30-december-6-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-07T19:42:40Z"
   },
   "will-ethereum-reach-1900-november-16-22-2026": {
     "outcome": 0,
