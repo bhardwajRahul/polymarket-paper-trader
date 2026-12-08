@@ -114,6 +114,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "bitcoin-above-50k-on-december-8-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1208,6 +1213,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-08T00:02:25Z"
+  },
+  "elon-musk-of-tweets-december-1-december-8-2026-340-359": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
+  "elon-musk-of-tweets-december-1-december-8-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
@@ -2469,6 +2484,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "ethereum-above-1400-on-december-8-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2968,6 +2988,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-05T14:42:29Z"
+  },
+  "hr1-sla-haj-2026-12-05-draw": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
+  "hr1-sla-haj-2026-12-05-sla": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "ilhan-omar-federally-charged-by-october-31-2026": {
     "outcome": 0,
@@ -3658,6 +3688,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
+  },
+  "por-alv-mor-2026-12-07-alv": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "por-ben-fam-2026-11-30-exact-score-any-other": {
     "outcome": 0,
@@ -5834,6 +5869,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-05T15:41:28Z"
   },
+  "will-bitcoin-dip-to-45k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
   "will-bitcoin-dip-to-46k-november-30-december-6-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -5843,6 +5883,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-46k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "will-bitcoin-dip-to-47k-on-december-4-2026": {
     "outcome": 1,
@@ -6289,10 +6334,20 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-reach-49k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
   "will-bitcoin-reach-50k-november-30-december-6-2026": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-reach-50k-on-december-7-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "will-bitcoin-reach-52k-november-30-december-6-2026": {
     "outcome": 0,
@@ -6994,6 +7049,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-14T13:35:59Z"
   },
+  "will-joy-odonnell-win-the-2026-brantfordbrant-south-by-election-1793634149234": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
+  },
   "will-jynxzi-ron-and-los-beat-the-minecraft-challenge-by-october-10-20261004": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7043,6 +7103,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
+  },
+  "will-kevin-davis-win-the-2026-brantfordbrant-south-by-election-1793634149233": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T18:34:43Z"
   },
   "will-ko-chih-en-win-the-next-kaohsiung-mayor-election-20260813125857601": {
     "outcome": 0,
