@@ -1204,6 +1204,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "elon-musk-of-tweets-december-1-december-8-2026-320-339": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T00:02:25Z"
+  },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3408,6 +3413,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-22T14:38:36Z"
+  },
+  "lal-sev-mala-2026-12-07-sev": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-08T00:02:25Z"
   },
   "lal-val-rea-2026-11-07-exact-score-any-other": {
     "outcome": 0,
