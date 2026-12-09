@@ -119,6 +119,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-08T18:34:43Z"
   },
+  "bitcoin-above-50k-on-december-9-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1238,6 +1243,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "elon-musk-of-tweets-december-7-december-9-2026-90-114": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "elon-musk-of-tweets-november-10-november-17-2026-200-219": {
     "outcome": 0,
@@ -3359,6 +3369,26 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
   },
+  "lal-ray-bil-2026-10-10-bil": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "lal-ray-bil-2026-10-10-btts": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "lal-ray-bil-2026-10-10-draw": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "lal-ray-bil-2026-10-10-ray": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "lal-ray-elc-2026-10-24-ray": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3664,6 +3694,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-06T14:20:13Z"
   },
+  "no-change-in-reserve-bank-of-new-zealands-interest-rates-at-the-december-2026-meeting-20260908230600004": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "no-change-in-reserve-bank-of-new-zealands-interest-rates-at-the-october-2026-meeting-20260729164521634": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -3753,6 +3788,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-10T12:36:40Z"
+  },
+  "reserve-bank-of-new-zealand-increases-interest-rates-by-25-bps-at-the-december-2026-meeting-20260908230600005": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "reserve-bank-of-new-zealand-increases-interest-rates-by-25-bps-at-the-october-2026-meeting-20260729164521635": {
     "outcome": 0,
@@ -4229,6 +4269,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
   },
+  "ucl-aek1-gal-2026-12-08-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "ucl-aek1-rma-2026-11-04-aek1": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4279,6 +4324,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-15T11:34:48Z"
   },
+  "ucl-ast-psg-2026-12-08-ast": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-ast-psg-2026-12-08-psg": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "ucl-ast-vf-2026-10-21-draw": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4328,6 +4383,21 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-22T11:57:57Z"
+  },
+  "ucl-bay-slp-2026-12-08-bay": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-bay-slp-2026-12-08-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-bay-slp-2026-12-08-slp": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "ucl-bet-fey-2026-10-21-bet": {
     "outcome": 1,
@@ -4393,6 +4463,21 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-04T14:37:45Z"
+  },
+  "ucl-fcb-mnc-2026-12-08-draw": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-fcb-mnc-2026-12-08-fcb": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-fcb-mnc-2026-12-08-mnc": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "ucl-fen-liv-2026-11-04-liv": {
     "outcome": 0,
@@ -4529,6 +4614,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-15T11:34:48Z"
   },
+  "ucl-mnu-rbl-2026-12-08-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-mnu-rbl-2026-12-08-mnu": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-mnu-rbl-2026-12-08-rbl": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "ucl-mnu-rom-2026-11-03-mnu": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4548,6 +4648,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-21T11:54:48Z"
+  },
+  "ucl-nap-bru-2026-12-08-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "ucl-por-nap-2026-11-04-nap": {
     "outcome": 0,
@@ -4659,6 +4764,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-21T11:54:48Z"
   },
+  "ucl-rom-spo-2026-12-08-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-rom-spo-2026-12-08-rom": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "ucl-rom-spo-2026-12-08-spo": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "ucl-sba-bet-2026-11-24-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4668,6 +4788,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
+  },
+  "ucl-sba-shd-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "ucl-sba-stu-2026-10-14-sba": {
     "outcome": 0,
@@ -5899,6 +6024,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-08T18:34:43Z"
   },
+  "will-bitcoin-dip-to-46k-on-december-8-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "will-bitcoin-dip-to-47k-on-december-4-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -6349,6 +6479,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-08T18:34:43Z"
   },
+  "will-bitcoin-reach-49k-on-december-8-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "will-bitcoin-reach-50k-november-30-december-6-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6358,6 +6493,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-08T18:34:43Z"
+  },
+  "will-bitcoin-reach-50k-on-december-8-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "will-bitcoin-reach-52k-november-30-december-6-2026": {
     "outcome": 0,
@@ -6618,6 +6758,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-06T13:22:08Z"
+  },
+  "will-erling-haaland-rank-in-googles-top-5-most-searched-people-of-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "will-ethereum-dip-to-1000-november-30-december-6-2026": {
     "outcome": 0,
@@ -7034,6 +7179,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-27T12:17:20Z"
   },
+  "will-jensen-huang-rank-in-googles-top-5-most-searched-people-of-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "will-jensen-huang-say-national-security-during-his-senate-hearing": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7294,6 +7444,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-02T16:01:07Z"
   },
+  "will-no-one-dissent-the-december-fed-decision-20260730000304474": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "will-no-one-dissent-the-october-fed-decision-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7489,10 +7644,20 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T14:58:02Z"
   },
+  "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-december-interest-rate-announcement-20260908230600013": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
+  },
   "will-the-bank-of-canada-increase-the-target-for-the-overnight-rate-by-25-bps-at-the-october-interest-rate-announcement-20260715203359316": {
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-28T16:59:06Z"
+  },
+  "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-december-interest-rate-announcement-20260908230600014": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "will-the-bank-of-canada-make-no-change-to-the-target-for-the-overnight-rate-at-the-october-interest-rate-announcement-20260715203359317": {
     "outcome": 0,
@@ -7838,6 +8003,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "will-thomas-aeschi-win-the-swiss-federal-council-by-election": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-09T21:08:51Z"
   },
   "will-together-win-the-third-most-seats-israel-2026": {
     "outcome": 1,
