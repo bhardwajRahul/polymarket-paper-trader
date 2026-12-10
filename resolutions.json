@@ -84,10 +84,30 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-10T14:56:43Z"
   },
+  "bitcoin-above-44k-on-december-10-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "bitcoin-above-46k-on-december-10-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "bitcoin-above-48k-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "bitcoin-above-50k-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "bitcoin-above-50k-on-december-3-2026": {
     "outcome": 1,
@@ -123,6 +143,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "bitcoin-above-52k-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "bitcoin-above-52k-on-december-4-2026": {
     "outcome": 0,
@@ -1069,6 +1094,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "col-kai-ucr-2026-12-10-exact-score-1-3": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "col-kob-lug-2026-12-10-exact-score-3-2": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "col-kps-csk-2026-12-10-exact-score-2-0": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "col-paf-mid-2026-11-26-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1078,6 +1118,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-06T14:20:13Z"
+  },
+  "col-sab-crv-2026-12-10-exact-score-2-3": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "col-scf-twe-2026-11-26-exact-score-any-other": {
     "outcome": 0,
@@ -1133,6 +1178,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
+  },
+  "donald-trump-of-truth-social-posts-december-4-december-11-2026-80-99": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "ecu1-man-mur-2026-12-05-mur": {
     "outcome": 1,
@@ -2494,6 +2544,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "ethereum-above-1400-on-december-10-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "ethereum-above-1400-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2529,6 +2584,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-06T18:52:23Z"
   },
+  "ethereum-above-1600-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "ethereum-above-1600-on-december-2-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2548,6 +2608,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-19T19:35:49Z"
+  },
+  "ethereum-above-1700-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "ethereum-above-1700-on-december-2-2026": {
     "outcome": 0,
@@ -3123,6 +3188,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-02T02:42:09Z"
+  },
+  "israeli-election-results-in-a-hung-parliament": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "itsb-ave-man-2026-11-22-exact-score-any-other": {
     "outcome": 0,
@@ -5029,6 +5099,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "uel-hbs-juv-2026-12-10-juv": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "uel-hbs-ofi-2026-11-05-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5944,15 +6019,30 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-28T15:35:49Z"
   },
+  "will-annual-inflation-be-3pt5-in-november": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "will-annual-inflation-be-3pt5-in-september-2026": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-14T15:46:27Z"
   },
+  "will-annual-inflation-be-3pt6-in-november": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "will-annual-inflation-be-3pt6-in-september-2026": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-14T15:46:27Z"
+  },
+  "will-annual-inflation-be-3pt7-in-november": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "will-annual-inflation-be-3pt7-in-october-2026": {
     "outcome": 1,
@@ -5963,6 +6053,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-14T15:46:27Z"
+  },
+  "will-annual-inflation-be-3pt8-in-november": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "will-anthropic-close-below-its-ipo-price-by-november-23-2026": {
     "outcome": 0,
@@ -6544,6 +6639,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-reach-52k-on-december-9-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "will-bitcoin-reach-53k-on-december-9-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "will-bitcoin-reach-54k-november-30-december-6-2026-from-december-4": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7044,6 +7149,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-01T10:51:29Z"
   },
+  "will-exactly-1-israeli-legislative-election-occur-before-a-government-is-formed-20260728195012185": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "will-exactly-2-israeli-legislative-elections-occur-before-a-government-is-formed-20260728195012186": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "will-flavio-bolsonaro-win-the-most-votes-in-the-first-round-of-the-2026-brazil-presidential-election": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7368,6 +7483,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T14:42:58Z"
+  },
+  "will-luiz-inacio-lula-da-silva-win-brazil-gadi-eizenkot-become-israeli-pm-and-democrats-win-the-us-senate": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "will-luiz-inacio-lula-da-silva-win-the-second-round-of-the-2026-brazilian-presidential-election-by-less-than-4": {
     "outcome": 1,
@@ -7904,6 +8024,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-09T17:46:48Z"
   },
+  "will-the-price-of-bitcoin-be-less-than-46000-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
   "will-the-price-of-bitcoin-be-less-than-50000-on-december-4-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -8018,6 +8143,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-04T14:37:45Z"
+  },
+  "will-the-swiss-national-bank-increase-the-snb-policy-rate-by-25-bps-at-the-december-meeting": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "will-the-swiss-national-bank-make-no-change-to-the-snb-policy-rate-at-the-december-meeting": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T22:52:50Z"
   },
   "will-the-tesla-roadster-fly-for-1s": {
     "outcome": 1,
