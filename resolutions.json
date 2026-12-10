@@ -2429,6 +2429,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-30T19:20:09Z"
   },
+  "es2-cas-eib-2026-11-06-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
+  },
   "es2-ceu-alm-2026-11-23-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3058,6 +3063,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-11T14:28:08Z"
+  },
+  "israel-x-iran-ceasefire-continues-through-december-6": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
   },
   "israel-x-iran-ceasefire-continues-through-november-15": {
     "outcome": 1,
@@ -4314,6 +4324,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-14T11:57:58Z"
   },
+  "ucl-ars-rma-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
+  },
+  "ucl-ars-rma-2026-12-09-rma": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
+  },
   "ucl-ast-fen-2026-10-14-ast": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4559,6 +4579,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-22T11:57:57Z"
   },
+  "ucl-lin2-fen-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
+  },
   "ucl-lin2-liv-2026-10-14-lin2": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4568,6 +4593,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-15T11:34:48Z"
+  },
+  "ucl-liv-por-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
   },
   "ucl-liv-vil-2026-10-20-liv": {
     "outcome": 1,
@@ -4694,6 +4724,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-26T16:57:52Z"
   },
+  "ucl-psv-atm-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
+  },
   "ucl-psv-bru-2026-11-04-psv": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4713,6 +4748,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
+  },
+  "ucl-rcl-bog-2026-12-09-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-10T01:05:59Z"
   },
   "ucl-rcl-com-2026-11-04-com": {
     "outcome": 1,
