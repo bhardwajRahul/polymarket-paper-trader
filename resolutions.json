@@ -1129,6 +1129,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "col-thu-gen-2026-12-10-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
   "col1-cjf-dep-2026-08-10-dep": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3749,6 +3754,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
   },
+  "next-israeli-government-formed-by-december-10-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
+  "next-israeli-government-formed-by-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
   "next-white-house-press-secretary-announced-by-november-30-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5059,6 +5074,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-06T14:20:13Z"
   },
+  "uel-ben-ofi-2026-12-10-exact-score-any-other": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
   "uel-bes-hbs-2026-11-26-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5073,6 +5093,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-23T11:43:51Z"
+  },
+  "uel-bou-plz-2026-12-10-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
   },
   "uel-cel-bes-2026-11-05-bes": {
     "outcome": 0,
@@ -5133,6 +5158,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-23T11:43:51Z"
+  },
+  "uel-lev-bes-2026-12-10-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
   },
   "uel-lev-olm-2026-11-05-lev": {
     "outcome": 0,
@@ -5894,6 +5924,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-18T15:43:56Z"
   },
+  "us-x-iran-effective-ceasefire-continues-through-december-3-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
+  "us-x-iran-effective-ceasefire-continues-through-december-7-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
   "us-x-iran-effective-ceasefire-continues-through-november-6-20261103": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -6088,6 +6128,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-05T14:46:46Z"
+  },
+  "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
   },
   "will-bernie-endorse-james-talarico-for-tx-sen-by-nov-2-2026-et": {
     "outcome": 0,
@@ -7224,6 +7269,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "will-gadi-eizenkot-be-the-next-prime-minister-of-israel": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
+  },
   "will-gemini-carbon-be-released-on-november-10-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7588,6 +7638,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-09T13:22:09Z"
+  },
+  "will-naftali-bennett-be-the-next-prime-minister-of-israel": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T03:50:54Z"
   },
   "will-national-party-win-the-most-seats-in-the-new-zealand-house-of-representatives-in-the-2026-new-zealand-legislative-election": {
     "outcome": 1,
