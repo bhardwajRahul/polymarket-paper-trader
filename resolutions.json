@@ -84,20 +84,40 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-10T14:56:43Z"
   },
+  "bitcoin-above-40k-on-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "bitcoin-above-44k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "bitcoin-above-44k-on-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
   },
+  "bitcoin-above-46k-on-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "bitcoin-above-48k-on-december-11-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
@@ -108,6 +128,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "bitcoin-above-50k-on-december-11-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "bitcoin-above-50k-on-december-3-2026": {
     "outcome": 1,
@@ -163,6 +188,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "bitcoin-above-54k-on-december-11-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "bitcoin-above-54k-on-december-3-2026": {
     "outcome": 1,
@@ -1184,6 +1214,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
   },
+  "donald-trump-of-truth-social-posts-december-4-december-11-2026-120-139": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "donald-trump-of-truth-social-posts-december-4-december-11-2026-80-99": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1294,10 +1329,50 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-08T22:04:10Z"
   },
+  "elon-musk-of-tweets-december-10-december-12-2026-0-39": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-10-december-12-2026-40-64": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-320-339": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-340-359": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-380-399": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-400-419": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "elon-musk-of-tweets-december-4-december-11-2026-500-519": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "elon-musk-of-tweets-december-7-december-9-2026-90-114": {
     "outcome": 1,
@@ -2554,6 +2629,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
   },
+  "ethereum-above-1400-on-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "ethereum-above-1400-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2573,6 +2653,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-08T18:34:43Z"
+  },
+  "ethereum-above-1500-on-december-11-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
@@ -3024,6 +3109,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-10T12:36:40Z"
   },
+  "fr2-lav-usd-2026-12-11-exact-score-3-2": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "fr2-pau-nan-2026-11-07-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3359,6 +3449,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-29T15:37:21Z"
   },
+  "lal-elc-sev-2026-12-11-sev": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "lal-esp-dep-2026-11-07-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3693,6 +3788,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "next-astra-model-6pt3-released-by-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "next-fable-model-5pt2-released-by-november-10-2026": {
     "outcome": 1,
@@ -4278,6 +4378,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
+  },
+  "spl-qad-fat-2026-12-11-fat": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "spl-qad-fay-2026-11-05-draw": {
     "outcome": 1,
@@ -6014,6 +6119,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-29T15:37:21Z"
   },
+  "will-ace-combat-8-wings-of-theve-win-best-audio-design-at-the-2026-game-awards-1785857786759": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-acm-neto-win-the-2026-bahia-gubernatorial-election": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6053,6 +6163,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-04T14:37:45Z"
+  },
+  "will-andi-amran-sulaiman-be-the-next-vice-president-of-indonesia": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "will-ann-kao-win-the-next-hsinchu-city-mayor-election-20260813135716401": {
     "outcome": 1,
@@ -6144,6 +6259,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-06T13:22:08Z"
   },
+  "will-big-walk-win-best-independent-game-at-the-2026-game-awards-1785857780317": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
+  "will-big-walk-win-best-multiplayer-at-the-2026-game-awards-1785857785575": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-bitcoin-dip-to-37k-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -6179,6 +6304,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-dip-to-45k-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-bitcoin-dip-to-45k-on-december-4-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -6193,6 +6323,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-46k-on-december-10-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "will-bitcoin-dip-to-46k-on-december-4-2026": {
     "outcome": 1,
@@ -7319,6 +7454,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-23T11:43:51Z"
   },
+  "will-grand-theft-auto-vi-win-best-audio-design-at-the-2026-game-awards-1785857786746": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-guilherme-derrite-win-the-most-votes-in-the-2026-sao-paulo-senate-election": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7609,6 +7749,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-18T15:43:56Z"
   },
+  "will-mina-the-hollower-win-best-independent-game-at-the-2026-game-awards-1785857780308": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-monthly-inflation-increase-by-0pt5-in-september-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7769,6 +7914,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
   },
+  "will-resident-evil-requiem-win-best-audio-design-at-the-2026-game-awards-1785857786740": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-ronaldo-caiado-finish-in-third-place-in-the-first-round-of-the-2026-brazilian-presidential-election": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7843,6 +7993,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-09T13:22:09Z"
+  },
+  "will-sugiono-be-the-next-vice-president-of-indonesia": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "will-team-spirit-win-blast-slam-viii": {
     "outcome": 0,
@@ -8014,6 +8169,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-24T17:50:38Z"
   },
+  "will-the-legend-of-zelda-ocarina-of-time-win-game-of-the-year-at-the-2026-game-awards-20260804145651099": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-11T23:36:37Z"
+  },
   "will-the-next-fable-model-5pt2-be-released-on-october-27-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -8023,6 +8183,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
+  },
+  "will-the-price-of-bitcoin-be-between-46000-48000-on-december-11-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-11T23:36:37Z"
   },
   "will-the-price-of-bitcoin-be-between-52000-54000-on-december-3-2026": {
     "outcome": 0,
