@@ -94,6 +94,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
   },
+  "bitcoin-above-42k-on-december-13-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "bitcoin-above-44k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -108,6 +113,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "bitcoin-above-44k-on-december-13-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
@@ -124,6 +134,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
   },
+  "bitcoin-above-46k-on-december-13-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -138,6 +153,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "bitcoin-above-48k-on-december-13-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
@@ -1043,6 +1063,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-12T15:32:19Z"
+  },
+  "bun-hof-bay-2026-12-13-bay": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "bun-hsv-moe-2026-11-06-exact-score-any-other": {
     "outcome": 0,
@@ -2054,6 +2079,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-07T13:29:25Z"
   },
+  "epl-ars-bou-2026-12-13-ars": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
+  "epl-ars-bou-2026-12-13-bou": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "epl-ars-eve-2026-10-24-ars": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2213,6 +2248,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-25T11:36:43Z"
+  },
+  "epl-cov-ast-2026-12-13-ast": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "epl-cov-ips-2026-12-01-exact-score-any-other": {
     "outcome": 0,
@@ -2569,6 +2609,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-22T14:38:36Z"
   },
+  "ere-psv-tel-2026-12-13-tel": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "ere-tel-zwo-2026-11-21-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2708,6 +2753,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "ethereum-above-1500-on-december-13-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
@@ -3213,6 +3263,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-03T01:28:44Z"
+  },
+  "government-shutdown-by-december-12": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "houthi-military-action-against-saudi-arabia-on-october-15": {
     "outcome": 0,
@@ -4203,6 +4258,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-09T16:27:26Z"
+  },
+  "sea-int-tor-2026-12-13-tor": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "sea-juv-laz-2026-10-18-juv": {
     "outcome": 0,
@@ -5414,6 +5474,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
   },
+  "ufc-chr52-cha9-2026-12-12-go-the-distance": {
+    "outcome": null,
+    "resolution_source": "closed_unresolvable",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "ufc-ilibul-erivis-2026-09-29-bulaid-win-by-ko-tko": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6424,6 +6489,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-09T21:08:51Z"
   },
+  "will-bitcoin-dip-to-47k-on-december-12-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "will-bitcoin-dip-to-47k-on-december-4-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -6873,6 +6943,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "will-bitcoin-reach-49k-on-december-12-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "will-bitcoin-reach-49k-on-december-7-2026": {
     "outcome": 0,
@@ -7489,6 +7564,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "will-furia-win-the-pgl-major-singapore-2026-1793811600000": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-13T21:44:20Z"
+  },
   "will-gadi-eizenkot-be-the-next-prime-minister-of-israel": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7878,6 +7958,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
+  },
+  "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "will-ndp-win-the-most-seats-in-the-2026-british-columbia-general-election": {
     "outcome": 0,
@@ -8283,6 +8368,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "will-the-price-of-bitcoin-be-between-46000-48000-on-december-13-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-13T21:44:20Z"
   },
   "will-the-price-of-bitcoin-be-between-52000-54000-on-december-3-2026": {
     "outcome": 0,
