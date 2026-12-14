@@ -3729,6 +3729,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-22T14:38:36Z"
   },
+  "lal-rea-osa-2026-12-13-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-14T02:11:14Z"
+  },
   "lal-rea-sev-2026-10-18-draw": {
     "outcome": 0,
     "resolution_source": "uma",
