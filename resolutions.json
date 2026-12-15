@@ -3969,6 +3969,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-12T22:16:45Z"
   },
+  "next-claude-opus-released-by-december-14-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-15T07:56:41Z"
+  },
   "next-fable-model-5pt2-released-by-november-10-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -6504,6 +6509,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
   },
+  "will-bitcoin-dip-to-44k-on-december-14-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-15T07:56:41Z"
+  },
   "will-bitcoin-dip-to-45k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -6513,6 +6523,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
+  },
+  "will-bitcoin-dip-to-45k-on-december-14-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-15T07:56:41Z"
   },
   "will-bitcoin-dip-to-45k-on-december-4-2026": {
     "outcome": 1,
@@ -7348,6 +7363,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
+  },
+  "will-ethereum-dip-to-1350-on-december-14-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-15T07:56:41Z"
   },
   "will-ethereum-dip-to-1400-december-7-13-2026": {
     "outcome": 0,
