@@ -164,6 +164,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-16T02:23:19Z"
   },
+  "bitcoin-above-46k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T17:18:12Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -4034,6 +4039,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-15T07:56:41Z"
   },
+  "next-claude-opus-released-by-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T17:18:12Z"
+  },
   "next-fable-model-5pt2-released-by-november-10-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4593,6 +4603,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
+  },
+  "spain-general-election-pp-vox-get-50-of-vote": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T17:18:12Z"
   },
   "spain-general-election-pp-vox-majority": {
     "outcome": 1,
@@ -6574,6 +6589,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-dip-to-43k-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T17:18:12Z"
+  },
   "will-bitcoin-dip-to-43k-on-december-6-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -7449,6 +7469,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-15T07:56:41Z"
   },
+  "will-ethereum-dip-to-1350-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T17:18:12Z"
+  },
   "will-ethereum-dip-to-1400-december-7-13-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -8219,6 +8244,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
   },
+  "will-pp-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T17:18:12Z"
+  },
   "will-pp-win-the-most-seats-in-the-2026-spanish-general-election": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -8238,6 +8268,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "will-psoe-win-the-most-seats-in-santa-cruz-de-tenerife-in-the-2026-spanish-general-election": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T17:18:12Z"
   },
   "will-psoe-win-the-most-seats-in-the-2026-spanish-general-election": {
     "outcome": 0,
@@ -8578,6 +8613,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
+  },
+  "will-the-price-of-bitcoin-be-between-42000-44000-on-december-16-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T17:18:12Z"
   },
   "will-the-price-of-bitcoin-be-between-44000-46000-on-december-12-2026": {
     "outcome": 0,
