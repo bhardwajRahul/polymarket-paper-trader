@@ -64,6 +64,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T17:14:20Z"
   },
+  "aus-ade-bri-2026-12-15-bri": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "aut-scr-wac-2026-11-06-wac": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -99,6 +104,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
   },
+  "bitcoin-above-42k-on-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "bitcoin-above-44k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -118,6 +128,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
+  },
+  "bitcoin-above-44k-on-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
@@ -144,6 +159,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
   },
+  "bitcoin-above-46k-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -163,6 +183,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
+  },
+  "bitcoin-above-48k-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
@@ -1129,6 +1154,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-11T14:28:08Z"
   },
+  "cdr-zar-fcb-2026-12-15-fcb": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "chi-hai-tie-2026-10-17-hai": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1283,6 +1313,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "donald-trump-of-truth-social-posts-december-8-december-15-2026-40-59": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "donald-trump-of-truth-social-posts-december-8-december-15-2026-60-79": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "ecu1-man-mur-2026-12-05-mur": {
     "outcome": 1,
@@ -1468,6 +1508,26 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
+  },
+  "elon-musk-of-tweets-december-8-december-15-2026-280-299": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "elon-musk-of-tweets-december-8-december-15-2026-300-319": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "elon-musk-of-tweets-december-8-december-15-2026-320-339": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "elon-musk-of-tweets-december-8-december-15-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "elon-musk-of-tweets-november-10-november-17-2026-200-219": {
     "outcome": 0,
@@ -4174,6 +4234,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-28T13:00:11Z"
   },
+  "russia-x-ukraine-major-prisoner-exchange-by-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "russia-x-ukraine-prisoner-exchange-by-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "saudi-arabia-military-action-against-yemen-on-october-29": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -6219,6 +6289,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "us-x-iran-effective-ceasefire-by-november-30-20261108": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "us-x-iran-effective-ceasefire-by-november-8-20261108": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7023,6 +7098,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-07T13:29:25Z"
+  },
+  "will-bitcoin-reach-45k-on-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "will-bitcoin-reach-48k-november-30-december-6-2026": {
     "outcome": 0,
@@ -8214,6 +8294,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-05T14:46:46Z"
   },
+  "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-october-15-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -8343,6 +8428,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-23T15:29:38Z"
+  },
+  "will-the-central-bank-of-chile-increase-the-monetary-policy-rate-by-25-bps-at-the-december-2026-meeting": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "will-the-central-bank-of-chile-make-no-change-to-the-monetary-policy-rate-at-the-december-2026-meeting": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "will-the-democrat-win-the-arizona-governor-race-in-2026": {
     "outcome": 1,
@@ -8489,6 +8584,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-12T22:16:45Z"
   },
+  "will-the-price-of-bitcoin-be-between-44000-46000-on-december-15-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
   "will-the-price-of-bitcoin-be-between-46000-48000-on-december-11-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -8503,6 +8603,16 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
+  },
+  "will-the-price-of-bitcoin-be-between-46000-48000-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T02:23:19Z"
   },
   "will-the-price-of-bitcoin-be-between-52000-54000-on-december-3-2026": {
     "outcome": 0,
