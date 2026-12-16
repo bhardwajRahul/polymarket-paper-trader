@@ -109,6 +109,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-16T02:23:19Z"
   },
+  "bitcoin-above-42k-on-december-16-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
   "bitcoin-above-44k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -133,6 +138,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-16T02:23:19Z"
+  },
+  "bitcoin-above-44k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
   },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
@@ -1469,6 +1479,21 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
   },
+  "elon-musk-of-tweets-december-14-december-16-2026-115-139": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
+  "elon-musk-of-tweets-december-14-december-16-2026-65-89": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
+  "elon-musk-of-tweets-december-14-december-16-2026-90-114": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2804,6 +2829,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-15T13:58:49Z"
   },
+  "ethereum-above-1300-on-december-16-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
   "ethereum-above-1300-on-december-7-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2828,6 +2858,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
+  },
+  "ethereum-above-1400-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
   },
   "ethereum-above-1400-on-december-5-2026": {
     "outcome": 0,
@@ -8629,6 +8664,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-16T02:23:19Z"
   },
+  "will-the-price-of-bitcoin-be-between-44000-46000-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
+  },
   "will-the-price-of-bitcoin-be-between-46000-48000-on-december-11-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -8708,6 +8748,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-09T17:46:48Z"
+  },
+  "will-the-price-of-bitcoin-be-less-than-42000-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-16T20:01:57Z"
   },
   "will-the-price-of-bitcoin-be-less-than-46000-on-december-10-2026": {
     "outcome": 0,
