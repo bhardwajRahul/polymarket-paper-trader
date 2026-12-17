@@ -1159,6 +1159,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-23T18:16:02Z"
   },
+  "cdr-cd4-alb-2026-12-16-cd4": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
   "cdr-tav-val-2026-10-28-val": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -1353,6 +1358,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
+  },
+  "efl-liv-bor-2026-12-16-draw": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
+  "efl-liv-bor-2026-12-16-liv": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
   },
   "efl-liv-cfc-2026-10-28-liv": {
     "outcome": 0,
@@ -3444,6 +3459,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-01T10:51:29Z"
   },
+  "iran-full-airspace-closure-by-december-15-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
   "iran-full-airspace-closure-by-october-31-2026-copy": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -3538,6 +3558,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-10T22:52:50Z"
+  },
+  "itc-nap-fio-2026-12-16-nap": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
   },
   "itsb-ave-man-2026-11-22-exact-score-any-other": {
     "outcome": 0,
@@ -6349,6 +6374,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-18T15:43:56Z"
   },
+  "us-x-iran-effective-ceasefire-continues-through-december-13-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
   "us-x-iran-effective-ceasefire-continues-through-december-3-20261130": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -6594,6 +6624,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-06T15:43:12Z"
   },
+  "will-bitcoin-dip-to-39k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
   "will-bitcoin-dip-to-39k-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -6603,6 +6638,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-dip-to-40k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
   },
   "will-bitcoin-dip-to-40k-on-december-5-2026": {
     "outcome": 0,
@@ -6614,10 +6654,20 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-dip-to-41k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
+  },
   "will-bitcoin-dip-to-42k-december-7-13-2026": {
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
+  },
+  "will-bitcoin-dip-to-42k-on-december-16-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
   },
   "will-bitcoin-dip-to-42k-on-december-6-2026": {
     "outcome": 0,
@@ -8918,6 +8968,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "will-trump-and-xi-hug-at-the-g20": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-17T13:13:01Z"
   },
   "will-trump-endorse-flavio-bolsonaro-for-president-of-brazil-20260803210809714": {
     "outcome": 0,
