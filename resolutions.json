@@ -109,6 +109,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
   },
+  "bitcoin-above-40k-on-december-18-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "bitcoin-above-42k-on-december-12-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -133,6 +138,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "bitcoin-above-42k-on-december-18-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "bitcoin-above-44k-on-december-10-2026": {
     "outcome": 1,
@@ -168,6 +178,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "bitcoin-above-44k-on-december-18-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
@@ -209,6 +224,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
   },
+  "bitcoin-above-46k-on-december-18-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -238,6 +258,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "bitcoin-above-48k-on-december-18-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
@@ -1119,6 +1144,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
   },
+  "bun-bay-wer-2026-12-18-bay": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "bun-bay-wer-2026-12-18-wer": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "bun-dor-b04-2026-11-29-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1364,6 +1399,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T20:16:52Z"
   },
+  "democratic-2028-presidential-odds-68-70-on-december-18": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "dfb-bay-fcm-2026-10-28-draw": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1378,6 +1418,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
+  },
+  "donald-trump-of-truth-social-posts-december-11-december-18-2026-40-59": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "donald-trump-of-truth-social-posts-december-11-december-18-2026-60-79": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "donald-trump-of-truth-social-posts-december-4-december-11-2026-120-139": {
     "outcome": 0,
@@ -1538,6 +1588,26 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "elon-musk-of-tweets-december-11-december-18-2026-300-319": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "elon-musk-of-tweets-december-11-december-18-2026-320-339": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "elon-musk-of-tweets-december-11-december-18-2026-340-359": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "elon-musk-of-tweets-december-11-december-18-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "elon-musk-of-tweets-december-12-december-14-2026-115-139": {
     "outcome": 0,
@@ -2954,6 +3024,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
   },
+  "ethereum-above-1400-on-december-18-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "ethereum-above-1400-on-december-5-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2998,6 +3073,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "ethereum-above-1500-on-december-18-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
@@ -4509,6 +4589,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-09T16:27:26Z"
   },
+  "sea-fro-laz-2026-12-18-fro": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "sea-fro-laz-2026-12-18-laz": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "sea-fro-lec-2026-10-29-fro": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4563,6 +4653,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-30T23:41:19Z"
+  },
+  "sea-lec-int-2026-12-18-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "sea-lec-int-2026-12-18-int": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "sea-mil-ata-2026-10-18-mil": {
     "outcome": 1,
@@ -6344,6 +6444,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-18T15:43:56Z"
   },
+  "uptspt-anti-cartel-operation-outside-of-the-uptspt-by-december-15-2026-20261202": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "us-announces-end-of-iranian-blockade-by-november-2-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -6463,6 +6568,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-17T13:13:01Z"
+  },
+  "us-x-iran-effective-ceasefire-continues-through-december-15-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "us-x-iran-effective-ceasefire-continues-through-december-3-20261130": {
     "outcome": 1,
@@ -8669,6 +8779,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-16T02:23:19Z"
   },
+  "will-the-central-bank-of-colombia-increase-the-monetary-policy-interest-rate-by-25-bps-at-the-december-2026-meeting": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
+  "will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest-rate-at-the-december-2026-meeting": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "will-the-democrat-win-the-arizona-governor-race-in-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -8809,6 +8929,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
   },
+  "will-the-price-of-bitcoin-be-between-38000-40000-on-december-18-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
+  },
   "will-the-price-of-bitcoin-be-between-42000-44000-on-december-16-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -8838,6 +8963,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
+  },
+  "will-the-price-of-bitcoin-be-between-44000-46000-on-december-18-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "will-the-price-of-bitcoin-be-between-46000-48000-on-december-11-2026": {
     "outcome": 1,
@@ -8918,6 +9048,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-09T17:46:48Z"
+  },
+  "will-the-price-of-bitcoin-be-less-than-38000-on-december-18-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T12:16:56Z"
   },
   "will-the-price-of-bitcoin-be-less-than-42000-on-december-16-2026": {
     "outcome": 0,
