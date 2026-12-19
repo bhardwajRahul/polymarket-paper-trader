@@ -1489,6 +1489,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-17T16:04:42Z"
   },
+  "el2-nth-exe-2026-12-19-draw": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T15:36:24Z"
+  },
   "elc-bbr-car-2026-10-10-car": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2344,6 +2349,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-07T13:29:25Z"
   },
+  "enl-hor-ht-2026-12-19-draw": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T15:36:24Z"
+  },
   "epl-ars-bou-2026-12-13-ars": {
     "outcome": 1,
     "resolution_source": "price",
@@ -2473,6 +2483,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-06T15:43:12Z"
+  },
+  "epl-bre-new-2026-12-19-bre": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T15:36:24Z"
   },
   "epl-bri-bre-2026-11-08-bri": {
     "outcome": 1,
@@ -4123,6 +4138,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-08T00:02:25Z"
+  },
+  "lal-sev-rrc-2026-12-19-sev": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-19T15:36:24Z"
   },
   "lal-val-rea-2026-11-07-exact-score-any-other": {
     "outcome": 0,
