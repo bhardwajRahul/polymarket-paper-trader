@@ -1499,6 +1499,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-19T12:16:56Z"
   },
+  "donald-trump-of-truth-social-posts-december-15-december-22-2026-60-79": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "donald-trump-of-truth-social-posts-december-4-december-11-2026-120-139": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1713,6 +1718,16 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-16T20:01:57Z"
+  },
+  "elon-musk-of-tweets-december-15-december-22-2026-280-299": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "elon-musk-of-tweets-december-15-december-22-2026-300-319": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
   },
   "elon-musk-of-tweets-december-17-december-19-2026-115-139": {
     "outcome": 1,
@@ -2608,6 +2623,31 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-21T15:30:38Z"
+  },
+  "epl-che-ast-2026-12-21-ast": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "epl-che-ast-2026-12-21-btts": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "epl-che-ast-2026-12-21-che": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "epl-che-ast-2026-12-21-exact-score-3-2": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "epl-che-ast-2026-12-21-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
   },
   "epl-che-bou-2026-10-10-bou": {
     "outcome": 0,
@@ -4064,6 +4104,31 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-12T15:32:19Z"
   },
+  "lal-bil-bet-2026-12-21-bet": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "lal-bil-bet-2026-12-21-bil": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "lal-bil-bet-2026-12-21-btts": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "lal-bil-bet-2026-12-21-exact-score-2-1": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "lal-bil-bet-2026-12-21-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "lal-bil-esp-2026-11-20-esp": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4504,6 +4569,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-16T17:18:12Z"
   },
+  "next-claude-opus-released-by-december-21-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "next-claude-opus-released-by-december-22-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "next-claude-opus-released-by-december-23-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "next-fable-model-5pt2-released-by-november-10-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -4679,6 +4759,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T13:07:22Z"
   },
+  "por-fam-por-2026-12-21-draw": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "por-fam-por-2026-12-21-fam": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "por-fam-por-2026-12-21-por": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "por-gil-est-2026-11-29-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4688,6 +4783,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-30T19:20:09Z"
+  },
+  "por-rio-ben-2026-12-21-rio": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
   },
   "por-scb-aro-2026-12-05-exact-score-any-other": {
     "outcome": 0,
@@ -6829,6 +6929,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-19T12:16:56Z"
   },
+  "us-x-iran-effective-ceasefire-continues-through-december-18-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "us-x-iran-effective-ceasefire-continues-through-december-3-20261130": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7044,6 +7149,26 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-05T14:46:46Z"
   },
+  "will-avengers-doomsday-opening-weekend-box-office-be-at-least-400m": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "will-avengers-doomsday-opening-weekend-box-office-be-between-300m-and-340m": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "will-avengers-doomsday-opening-weekend-box-office-be-between-340m-and-360m": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "will-avengers-doomsday-opening-weekend-box-office-be-between-360m-and-400m": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "will-avengers-doomsday-score-at-least-40-on-the-rotten-tomatoes-tomatometer": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7139,6 +7264,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-18T12:52:07Z"
   },
+  "will-bitcoin-dip-to-42k-on-december-21-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
+  },
   "will-bitcoin-dip-to-42k-on-december-6-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -7173,6 +7303,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-15T07:56:41Z"
+  },
+  "will-bitcoin-dip-to-44k-on-december-21-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
   },
   "will-bitcoin-dip-to-45k-on-december-10-2026": {
     "outcome": 0,
@@ -8093,6 +8228,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-ethereum-dip-to-1400-on-december-21-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-22T14:08:31Z"
   },
   "will-ethereum-dip-to-1500-in-november-2026": {
     "outcome": 0,
