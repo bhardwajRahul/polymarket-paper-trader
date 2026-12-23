@@ -1749,6 +1749,16 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T14:08:31Z"
   },
+  "elon-musk-of-tweets-december-15-december-22-2026-320-339": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "elon-musk-of-tweets-december-15-december-22-2026-340-359": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "elon-musk-of-tweets-december-17-december-19-2026-115-139": {
     "outcome": 1,
     "resolution_source": "price",
@@ -1773,6 +1783,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-21T19:57:07Z"
+  },
+  "elon-musk-of-tweets-december-21-december-23-2026-65-89": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
   },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
@@ -3899,6 +3914,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-02T02:42:09Z"
   },
+  "isc-int-laz-2026-12-22-btts": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "isc-int-laz-2026-12-22-int": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "isc-int-laz-2026-12-22-laz": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "israel-election-any-coalition-wins-a-majority": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4539,6 +4569,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
   },
+  "msft-close-above-460-on-december-22-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "next-astra-model-6pt1-released-by-november-11-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4814,6 +4849,21 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T14:08:31Z"
   },
+  "por-scb-acv-2026-12-22-acv": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "por-scb-acv-2026-12-22-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "por-scb-acv-2026-12-22-scb": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "por-scb-aro-2026-12-05-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4823,6 +4873,16 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-10T12:36:40Z"
+  },
+  "por-spo-est-2026-12-22-est": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "por-spo-est-2026-12-22-spo": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
   },
   "reserve-bank-of-new-zealand-increases-interest-rates-by-25-bps-at-the-december-2026-meeting-20260908230600005": {
     "outcome": 1,
@@ -7194,6 +7254,21 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-22T14:08:31Z"
   },
+  "will-avengers-doomsday-opening-weekend-box-office-be-between-400m-and-415m-higher-brackets": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "will-avengers-doomsday-opening-weekend-box-office-be-between-445m-and-460m-higher-brackets": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "will-avengers-doomsday-opening-weekend-box-office-be-less-than-400m-higher-brackets": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "will-avengers-doomsday-score-at-least-40-on-the-rotten-tomatoes-tomatometer": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7309,6 +7384,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-21T15:30:38Z"
   },
+  "will-bitcoin-dip-to-43k-on-december-22-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
+  },
   "will-bitcoin-dip-to-43k-on-december-6-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -7333,6 +7413,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-22T14:08:31Z"
+  },
+  "will-bitcoin-dip-to-44k-on-december-22-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T13:54:07Z"
   },
   "will-bitcoin-dip-to-45k-on-december-10-2026": {
     "outcome": 0,
