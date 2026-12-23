@@ -214,6 +214,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T17:40:57Z"
   },
+  "bitcoin-above-44k-on-december-23-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
+  },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -279,6 +284,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T17:40:57Z"
   },
+  "bitcoin-above-46k-on-december-23-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
+  },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -328,6 +338,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-21T19:57:07Z"
+  },
+  "bitcoin-above-48k-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
   },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
@@ -3344,6 +3359,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T17:40:57Z"
   },
+  "ethereum-above-1500-on-december-23-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
+  },
   "ethereum-above-1500-on-december-3-2026": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -5283,6 +5303,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-18T11:11:42Z"
+  },
+  "solana-above-60-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
   },
   "spain-general-election-pp-vox-get-50-of-vote": {
     "outcome": 0,
@@ -9569,6 +9594,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-22T17:40:57Z"
   },
+  "will-the-price-of-bitcoin-be-between-44000-46000-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
+  },
   "will-the-price-of-bitcoin-be-between-46000-48000-on-december-11-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -9603,6 +9633,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-21T19:57:07Z"
+  },
+  "will-the-price-of-bitcoin-be-between-46000-48000-on-december-23-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-23T17:34:20Z"
   },
   "will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026": {
     "outcome": 0,
