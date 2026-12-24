@@ -1594,6 +1594,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
   },
+  "egy1-sms-pyf-2026-12-23-pyf": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
   "el1-wyc-hud-2026-11-14-halftime-result-draw": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -1784,6 +1789,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-20T12:25:15Z"
   },
+  "elon-musk-of-tweets-december-18-december-25-2026-300-319": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
   "elon-musk-of-tweets-december-19-december-21-2026-40-64": {
     "outcome": 0,
     "resolution_source": "price",
@@ -1798,6 +1808,16 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-21T19:57:07Z"
+  },
+  "elon-musk-of-tweets-december-21-december-23-2026-140-164": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
+  "elon-musk-of-tweets-december-21-december-23-2026-165-189": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
   },
   "elon-musk-of-tweets-december-21-december-23-2026-65-89": {
     "outcome": 0,
@@ -5449,6 +5469,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-21T19:57:07Z"
   },
+  "uae1-ajm-aw-2026-12-23-aw": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
   "ucl-aek1-gal-2026-12-08-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -7494,6 +7519,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-20T12:25:15Z"
   },
+  "will-bitcoin-dip-to-46k-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
   "will-bitcoin-dip-to-46k-on-december-4-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -7994,6 +8024,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
   },
+  "will-bitcoin-reach-49k-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
+  },
   "will-bitcoin-reach-49k-on-december-7-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -8018,6 +8053,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-bitcoin-reach-50k-on-december-23-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-24T13:58:14Z"
   },
   "will-bitcoin-reach-50k-on-december-7-2026": {
     "outcome": 0,
