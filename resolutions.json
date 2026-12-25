@@ -1169,6 +1169,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-07T17:32:55Z"
   },
+  "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-decision": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
+  "boxing-paul-doumbe-2026-12-24-fighter-143377-win-by-ko-tko-dq": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
   "bra-bra-cru-2026-10-12-bra": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -1619,6 +1629,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-29T13:07:20Z"
   },
+  "egy1-ccc-eas-2026-12-24-eas": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
   "egy1-sms-pyf-2026-12-23-pyf": {
     "outcome": 0,
     "resolution_source": "price",
@@ -1818,6 +1833,16 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-24T13:58:14Z"
+  },
+  "elon-musk-of-tweets-december-18-december-25-2026-340-359": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
+  "elon-musk-of-tweets-december-18-december-25-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
   },
   "elon-musk-of-tweets-december-19-december-21-2026-40-64": {
     "outcome": 0,
@@ -7579,6 +7604,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-15T01:54:19Z"
   },
+  "will-bitcoin-dip-to-47k-on-december-24-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
   "will-bitcoin-dip-to-47k-on-december-4-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -8089,6 +8119,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-24T13:58:14Z"
   },
+  "will-bitcoin-reach-50k-on-december-24-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
   "will-bitcoin-reach-50k-on-december-7-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -8098,6 +8133,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-09T21:08:51Z"
+  },
+  "will-bitcoin-reach-51k-on-december-24-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
   },
   "will-bitcoin-reach-52k-november-30-december-6-2026": {
     "outcome": 0,
@@ -9329,6 +9369,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-19T13:23:13Z"
   },
+  "will-santa-deliver-between-8200000000-and-8300000000-gifts-for-christmas-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-25T13:54:13Z"
+  },
   "will-save-the-children-win-the-nobel-peace-prize-in-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -9358,6 +9403,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T13:29:42Z"
+  },
+  "will-spider-man-die-in-avengers-doomsday-20260701214259199": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-25T13:54:13Z"
   },
   "will-strc-hit-100-by-september-30-20260618001621118": {
     "outcome": 0,
