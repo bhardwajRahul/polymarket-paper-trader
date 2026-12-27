@@ -379,6 +379,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-25T17:23:50Z"
   },
+  "bitcoin-above-48k-on-december-26-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "bitcoin-above-48k-on-december-7-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -423,6 +428,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-25T17:23:50Z"
+  },
+  "bitcoin-above-50k-on-december-26-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "bitcoin-above-50k-on-december-3-2026": {
     "outcome": 1,
@@ -1909,6 +1919,16 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-23T13:54:07Z"
   },
+  "elon-musk-of-tweets-december-24-december-26-2026-115-139": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "elon-musk-of-tweets-december-24-december-26-2026-140-164": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "elon-musk-of-tweets-december-24-december-26-2026-40-64": {
     "outcome": 0,
     "resolution_source": "price",
@@ -1918,6 +1938,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-26T13:13:09Z"
+  },
+  "elon-musk-of-tweets-december-24-december-26-2026-90-114": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
@@ -2904,6 +2929,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-07T13:07:55Z"
   },
+  "epl-ful-bri-2026-12-26-bri": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "epl-ful-hul-2026-10-17-ful": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -2929,6 +2959,26 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T16:59:39Z"
   },
+  "epl-hul-liv-2026-12-26-draw": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-hul-liv-2026-12-26-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-hul-liv-2026-12-26-hul": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-hul-liv-2026-12-26-liv": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "epl-hul-not-2026-12-02-exact-score-any-other": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2953,6 +3003,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T17:14:20Z"
+  },
+  "epl-ips-bre-2026-12-26-bre": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-ips-bre-2026-12-26-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "epl-ips-ful-2026-10-10-ips": {
     "outcome": 1,
@@ -3103,6 +3163,21 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-03T14:21:15Z"
+  },
+  "epl-new-mac-2026-12-26-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-new-mac-2026-12-26-mac": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-new-mac-2026-12-26-new": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "epl-new-mun-2026-12-02-exact-score-any-other": {
     "outcome": 0,
@@ -7694,6 +7769,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-05T15:41:28Z"
   },
+  "will-bitcoin-dip-to-48k-on-december-26-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "will-bitcoin-dip-to-49k-on-december-25-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -8203,6 +8283,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-25T13:54:13Z"
+  },
+  "will-bitcoin-reach-50k-on-december-26-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "will-bitcoin-reach-50k-on-december-7-2026": {
     "outcome": 0,
@@ -9479,6 +9564,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-18T12:52:07Z"
   },
+  "will-shunji-kono-win-the-2026-miyazaki-gubernatorial-election": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "will-solana-dip-to-50-december-7-13-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -9869,10 +9959,20 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-25T17:23:50Z"
   },
+  "will-the-price-of-bitcoin-be-between-48000-50000-on-december-26-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
+  },
   "will-the-price-of-bitcoin-be-between-50000-52000-on-december-25-2026": {
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-25T17:23:50Z"
+  },
+  "will-the-price-of-bitcoin-be-between-50000-52000-on-december-26-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-27T13:25:14Z"
   },
   "will-the-price-of-bitcoin-be-between-52000-54000-on-december-3-2026": {
     "outcome": 0,
