@@ -74,6 +74,31 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-07T13:07:55Z"
   },
+  "avengers-doomsday-2nd-weekend-box-office-threshold-48": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
+  "avengers-doomsday-2nd-weekend-box-office-threshold-52": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
+  "avengers-doomsday-2nd-weekend-box-office-threshold-54": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
+  "avengers-doomsday-2nd-weekend-box-office-threshold-56": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
+  "avengers-doomsday-2nd-weekend-box-office-threshold-60": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
   "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -1943,6 +1968,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "elon-musk-of-tweets-december-22-december-29-2026-320-339": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
   },
   "elon-musk-of-tweets-december-24-december-26-2026-115-139": {
     "outcome": 0,
@@ -4274,6 +4304,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-11T14:28:08Z"
   },
+  "israel-x-iran-ceasefire-continues-through-december-28": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
   "israel-x-iran-ceasefire-continues-through-december-6": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -5183,6 +5218,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-30T19:20:09Z"
+  },
+  "por-por-nac-2026-12-28-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
+  "por-por-nac-2026-12-28-nac": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
   },
   "por-por-spo-2026-11-29-exact-score-any-other": {
     "outcome": 0,
@@ -7379,6 +7424,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-26T13:13:09Z"
   },
+  "us-x-iran-effective-ceasefire-continues-through-december-25-20261130": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
   "us-x-iran-effective-ceasefire-continues-through-december-3-20261130": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -8374,6 +8424,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-24T13:58:14Z"
   },
+  "will-bitcoin-reach-49k-on-december-28-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
+  },
   "will-bitcoin-reach-49k-on-december-7-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -8413,6 +8468,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "will-bitcoin-reach-50k-on-december-28-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
   },
   "will-bitcoin-reach-50k-on-december-7-2026": {
     "outcome": 0,
@@ -9278,6 +9338,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-08T18:34:43Z"
+  },
+  "will-jumanji-open-world-opening-weekend-box-office-be-at-least-65m": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-29T15:05:30Z"
   },
   "will-jynxzi-ron-and-los-beat-the-minecraft-challenge-by-october-10-20261004": {
     "outcome": 1,
