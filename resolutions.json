@@ -259,6 +259,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-25T17:23:50Z"
   },
+  "bitcoin-above-44k-on-december-30-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T18:01:25Z"
+  },
   "bitcoin-above-46k-on-december-10-2026": {
     "outcome": 1,
     "resolution_source": "price",
@@ -343,6 +348,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-29T18:17:25Z"
+  },
+  "bitcoin-above-46k-on-december-30-2026": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T18:01:25Z"
   },
   "bitcoin-above-48k-on-december-10-2026": {
     "outcome": 0,
