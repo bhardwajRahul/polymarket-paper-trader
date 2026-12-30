@@ -1984,6 +1984,26 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-29T15:05:30Z"
   },
+  "elon-musk-of-tweets-december-22-december-29-2026-340-359": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "elon-musk-of-tweets-december-22-december-29-2026-360-379": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "elon-musk-of-tweets-december-22-december-29-2026-380-399": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "elon-musk-of-tweets-december-22-december-29-2026-400-419": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
   "elon-musk-of-tweets-december-24-december-26-2026-115-139": {
     "outcome": 0,
     "resolution_source": "price",
@@ -3034,6 +3054,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-07T13:07:55Z"
   },
+  "epl-eve-mac-2026-12-29-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "epl-eve-mac-2026-12-29-mac": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
   "epl-ful-bri-2026-12-26-bri": {
     "outcome": 1,
     "resolution_source": "price",
@@ -3063,6 +3093,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T16:59:39Z"
+  },
+  "epl-hul-lee-2026-12-29-hul": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "epl-hul-lee-2026-12-29-lee": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
   },
   "epl-hul-liv-2026-12-26-draw": {
     "outcome": 1,
@@ -5188,6 +5228,16 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-10-12T15:32:19Z"
+  },
+  "por-ben-spo-2026-12-29-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "por-cas-fam-2026-12-29-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
   },
   "por-cas-scb-2026-11-30-exact-score-any-other": {
     "outcome": 0,
@@ -9713,6 +9763,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
+  },
+  "will-raising-the-cannons-season-1-be-the-top-us-netflix-show-this-week-20261229": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-30T14:25:12Z"
   },
   "will-raphael-glucksman-win-the-socialist-party-nomination-to-contest-the-2027-french-presidential-elections-20260710182042071": {
     "outcome": 1,
