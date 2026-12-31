@@ -2049,6 +2049,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-28T21:08:56Z"
   },
+  "elon-musk-of-tweets-december-28-december-30-2026-140-164": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-31T14:37:31Z"
+  },
   "elon-musk-of-tweets-december-3-december-5-2026-40-64": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -2989,6 +2994,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-13T21:44:20Z"
   },
+  "epl-cov-bre-2026-12-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-31T14:37:31Z"
+  },
   "epl-cov-che-2026-12-27-che": {
     "outcome": 1,
     "resolution_source": "price",
@@ -3073,6 +3083,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-30T14:25:12Z"
+  },
+  "epl-ful-ars-2026-12-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-31T14:37:31Z"
   },
   "epl-ful-bri-2026-12-26-bri": {
     "outcome": 1,
@@ -3168,6 +3183,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "epl-ips-che-2026-12-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-31T14:37:31Z"
   },
   "epl-ips-ful-2026-10-10-ips": {
     "outcome": 1,
@@ -3308,6 +3328,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-28T16:46:16Z"
+  },
+  "epl-mun-sun-2026-12-30-exact-score-any-other": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2026-12-31T14:37:31Z"
   },
   "epl-mun-tot-2026-10-10-mun": {
     "outcome": 0,
