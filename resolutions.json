@@ -4454,6 +4454,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-01T17:22:12Z"
   },
+  "israeli-airspace-closed-by-december-31-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "israeli-airspace-closed-by-november-30-2026": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -4969,6 +4974,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-08T13:29:34Z"
   },
+  "miguel-daz-canel-out-as-president-of-cuba-by-december-31": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "military-action-against-saudi-oil-pipeline-east-west-by-october-15": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -5028,6 +5038,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
+  },
+  "mojtaba-khamenei-seen-in-public-by-december-31-671": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "msft-close-above-460-on-december-22-2026": {
     "outcome": 0,
@@ -5858,6 +5873,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-11T13:07:22Z"
+  },
+  "taylor-swift-pregnant-before-2027": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "trump-renames-ai-by-september-30": {
     "outcome": 1,
@@ -7539,6 +7559,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-11T03:50:54Z"
   },
+  "us-x-iran-effective-ceasefire-continues-through-january-8-2027-20261130": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "us-x-iran-effective-ceasefire-continues-through-november-6-20261103": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7614,6 +7639,16 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-03T14:21:15Z"
   },
+  "will-4-jensen-huang-affairs-be-reported-by-december-31": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
+  "will-5-jensen-huang-affairs-be-reported-by-december-31": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-a-turkey-audibly-gobble-during-the-thanksgiving-turkey-pardon-on-november-24": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -7633,6 +7668,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
+  },
+  "will-alberta-vote-for-independence-in-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-aleksandar-repic-win-the-2026-ljubljana-mayoral-election": {
     "outcome": 0,
@@ -7884,6 +7924,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "will-bitcoin-dip-to-42pt5k-in-december-2026-from-december-5": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-bitcoin-dip-to-43k-on-december-15-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -7933,6 +7978,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-23T13:54:07Z"
+  },
+  "will-bitcoin-dip-to-45k-in-december-2026-from-december-23": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-bitcoin-dip-to-45k-on-december-10-2026": {
     "outcome": 0,
@@ -8028,6 +8078,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-05T15:41:28Z"
+  },
+  "will-bitcoin-dip-to-47pt5k-in-december-2026-from-december-24": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-bitcoin-dip-to-48k-december-21-27-2026": {
     "outcome": 0,
@@ -8619,6 +8674,11 @@
     "resolution_source": "price",
     "resolved_at": "2026-12-10T22:52:50Z"
   },
+  "will-bitcoin-reach-52pt5k-in-december-2026": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-bitcoin-reach-53k-on-december-9-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -8868,6 +8928,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-21T14:42:58Z"
+  },
+  "will-david-sacks-leave-the-trump-administration-before-2027": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-denny-hamlin-win-the-2026-nascar-cup-series-championship-20260722193936788": {
     "outcome": 0,
@@ -9274,6 +9339,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-11-27T16:43:54Z"
   },
+  "will-frank-ocean-release-a-new-song-in-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-furia-win-the-pgl-major-singapore-2026-1793811600000": {
     "outcome": 1,
     "resolution_source": "uma",
@@ -9298,6 +9368,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-11-09T21:07:52Z"
+  },
+  "will-google-have-the-best-ai-model-at-the-end-of-december-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-google-have-the-best-ai-model-at-the-end-of-october-2026-20260811194841120": {
     "outcome": 1,
@@ -9398,6 +9473,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-10-27T12:17:20Z"
+  },
+  "will-israel-strike-4-countries-in-november-2025": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-ivica-dacic-win-the-second-most-votes-in-the-first-round-of-the-2026-serbian-presidential-election": {
     "outcome": 1,
@@ -9724,6 +9804,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-27T12:17:20Z"
   },
+  "will-openai-have-the-best-ai-model-at-the-end-of-december-2026": {
+    "outcome": 1,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-other-mommy-opening-weekend-box-office-be-between-21m-and-24m": {
     "outcome": 0,
     "resolution_source": "uma",
@@ -9898,6 +9983,11 @@
     "outcome": 0,
     "resolution_source": "price",
     "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "will-solana-dip-to-50-by-december-31-2026-from-june-8": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-solana-dip-to-50-december-7-13-2026": {
     "outcome": 0,
@@ -10524,10 +10614,25 @@
     "resolution_source": "uma",
     "resolved_at": "2026-10-16T11:29:12Z"
   },
+  "will-the-us-invade-a-latin-american-country-in-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
   "will-theburntpeanut-finish-gta-vi-by-november-26": {
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-26T16:57:52Z"
+  },
+  "will-there-be-at-least-10000-measles-cases-in-the-us-in-2026-418-668-617-245-787-217": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
+  },
+  "will-there-be-between-17-and-19-earthquakes-of-magnitude-7pt0-or-higher-worldwide-in-2026": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T15:00:31Z"
   },
   "will-there-be-between-25-and-29-average-daily-transits-of-the-bab-el-mandeb-strait-on-october-31": {
     "outcome": 1,
