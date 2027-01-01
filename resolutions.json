@@ -439,6 +439,11 @@
     "resolution_source": "uma",
     "resolved_at": "2026-12-07T19:42:40Z"
   },
+  "bitcoin-above-48k-on-january-1-2027": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T18:31:41Z"
+  },
   "bitcoin-above-50k-on-december-10-2026": {
     "outcome": 0,
     "resolution_source": "price",
@@ -2038,6 +2043,11 @@
     "outcome": 1,
     "resolution_source": "price",
     "resolved_at": "2026-12-27T13:25:14Z"
+  },
+  "elon-musk-of-tweets-december-25-january-1-2027-320-339": {
+    "outcome": 0,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T18:31:41Z"
   },
   "elon-musk-of-tweets-december-26-december-28-2026-40-64": {
     "outcome": 0,
@@ -3833,6 +3843,11 @@
     "outcome": 0,
     "resolution_source": "uma",
     "resolved_at": "2026-12-04T19:26:36Z"
+  },
+  "ethereum-above-1600-on-january-1-2027": {
+    "outcome": 1,
+    "resolution_source": "price",
+    "resolved_at": "2027-01-01T18:31:41Z"
   },
   "ethereum-above-1600-on-november-19-2026": {
     "outcome": 1,
@@ -7763,6 +7778,11 @@
     "outcome": 1,
     "resolution_source": "uma",
     "resolved_at": "2026-11-25T17:16:47Z"
+  },
+  "will-anthropics-valuation-hit-high-2pt25t-by-december-31": {
+    "outcome": 0,
+    "resolution_source": "uma",
+    "resolved_at": "2027-01-01T18:31:41Z"
   },
   "will-any-presidential-candidate-win-outright-in-the-first-round-of-the-brazil-election": {
     "outcome": 0,
